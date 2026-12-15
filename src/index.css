@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    direction: rtl;
+    font-family: 'IBM Plex Sans Arabic', 'Cairo', system-ui, sans-serif;
+    background-color: #EFEBE5;
+    color: #2C1C14;
+  }
+
+  body {
+    background-color: #EFEBE5;
+    color: #2C1C14;
+    margin: 0;
+  }
+
+  input, select, textarea {
+    background-color: #FFFFFF;
+    border: 1px solid #CBBFB3;
+    color: #2C1C14;
+  }
+
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #623E2A;
+    box-shadow: 0 0 0 2px rgba(98, 62, 42, 0.16);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+  font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', monospace;
+}
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  .print-area,
+  .print-area * {
+    visibility: visible !important;
+  }
+  .print-area {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100% !important;
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    padding: 20px !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    z-index: 99999 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
